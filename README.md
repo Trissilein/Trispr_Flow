@@ -1,4 +1,11 @@
-# Trispr Flow
+# Trispr Flow (deprecated)
+
+> [!WARNING]
+> **This project is deprecated and no longer maintained.** It has been replaced by **[Trispr Flow Lite](https://github.com/Trissilein/Trispr_Flow_Lite)**: a leaner rewrite with the same local dictation, a signed installer and built-in updates.
+> Download the current version: [Trispr Flow Lite releases](https://github.com/Trissilein/Trispr_Flow_Lite/releases/latest).
+
+---
+
 
 > Offline-first dictation and system-audio transcription with local Ollama refinement.
 
